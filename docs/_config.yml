@@ -1,0 +1,10 @@
+title: Apple-block AP — руководство
+description: Wi-Fi точка, которая режет трафик к Apple, и помощь пострадавшим от мошенников с Apple ID
+lang: ru
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false

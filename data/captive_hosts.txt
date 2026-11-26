@@ -1,0 +1,9 @@
+# Проверочные имена iOS/macOS: отвечаем адресом точки (host-record, НЕ address=), чтобы iOS показывал «есть интернет».
+captive.apple.com
+apple.com
+www.apple.com
+www.appleiphonecell.com
+www.itools.info
+www.ibook.info
+www.airport.us
+www.thinkdifferent.us

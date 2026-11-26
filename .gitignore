@@ -1,0 +1,11 @@
+.env
+state/
+secrets/
+*.pcap
+*.pcapng
+*.log
+*.leases
+ap_password*
+*.key
+*.pem
+__pycache__/
